@@ -1,0 +1,35 @@
+# Unreal Engine
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.pdb
+
+# Rider
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled binaries (keep .uplugin and source)
+*.dll
+*.dylib
+*.so
+*.pdb
+*.exp
+*.lib
